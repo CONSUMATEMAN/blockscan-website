@@ -13,6 +13,24 @@ const EXTERNAL_LINK_PROPS = {
   rel: "noopener noreferrer",
 };
 
+const launchButtonStyle = {
+  display: "inline-flex",
+  alignItems: "center",
+  justifyContent: "center",
+  gap: 8,
+  background: "linear-gradient(135deg, #ffe878 0%, #FCD303 48%, #e6a900 100%)",
+  color: "#080808",
+  padding: "12px 19px",
+  borderRadius: 8,
+  fontWeight: 900,
+  fontSize: 12,
+  letterSpacing: 1,
+  textDecoration: "none",
+  border: "1px solid rgba(255,232,120,0.9)",
+  boxShadow: "0 0 18px rgba(252,211,3,0.38)",
+  whiteSpace: "nowrap" as const,
+};
+
 type MarketData = {
   pair: string;
   price: number | null;
@@ -674,6 +692,14 @@ export default function Home() {
           aria-label="Main navigation"
           className={`nav-links ${menuOpen ? "nav-open" : ""}`}
         >
+          <a
+            href="/launch"
+            onClick={closeMenu}
+            style={launchButtonStyle}
+          >
+            🚀 BLOCK LAUNCH
+          </a>
+
           <a href="#home" onClick={closeMenu}>HOME</a>
           <a href="#market" onClick={closeMenu}>$BLOCK MARKET</a>
           <a href="#utilities" onClick={closeMenu}>UTILITIES</a>
@@ -779,7 +805,6 @@ export default function Home() {
         <span>$BLOCK ECOSYSTEM</span>
       </div>
 
-      {/* NEW LIVE $BLOCK MARKET TRACKER */}
       <BlockMarketTracker />
 
       <section className="section ecosystem" id="utilities">
@@ -836,14 +861,23 @@ export default function Home() {
         <div className="future-utility">
           <div className="future-icon">✧</div>
           <div>
-            <span>EXPANDING THE ECOSYSTEM</span>
+            <span>NOW AVAILABLE</span>
             <h3>BLOCK LAUNCH</h3>
             <p>
-              A dedicated token launch utility designed to simplify
-              token creation and deployment, with integrated $BLOCK rewards.
+              Create and deploy tokens through the BLOCKSCAN ecosystem,
+              with an integrated $BLOCK reward mechanism.
             </p>
+            <a
+              href="/launch"
+              style={{
+                ...launchButtonStyle,
+                marginTop: 14,
+              }}
+            >
+              🚀 OPEN BLOCK LAUNCH →
+            </a>
           </div>
-          <span className="future-status">COMING SOON</span>
+          <span className="future-status">LIVE</span>
         </div>
       </section>
 
