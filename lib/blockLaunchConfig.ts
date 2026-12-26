@@ -1,0 +1,11 @@
+
+export const BLOCK_LAUNCH_FACTORY_ADDRESS =
+  "0x1ba33191a480eef96f5343d4442b0d95b9c69596";
+
+export const BLOCK_LAUNCH_CHAIN_ID = 56;
+
+export const BLOCK_LAUNCH_EXPLORER =
+  "https://bscscan.com";
+
+export const BLOCK_LAUNCH_FACTORY_URL =
+  `${BLOCK_LAUNCH_EXPLORER}/address/${BLOCK_LAUNCH_FACTORY_ADDRESS}`;
